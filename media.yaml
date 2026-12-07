@@ -7,31 +7,40 @@ whisper_replacements: dj4e-whisper-replacements.txt
 entries:
   2026-11-16-Week12.m4v:
     logical_key: DJF26_12
-    title: 'DJF26 Week 12: Owned Rows, Menus, and Crispy Forms (7:54)'
+    title: 'Week 12: Owned Rows, Menus, and Crispy Forms (7:54)'
+    title_ai: 'Marketplace Ownership and Final Project Overview (7:54)'
     tags: djf26, si357, si664, django, lecture, marketplace, mkt1
     size: 592027748
     sha256: 6409908c6b68e0de8b833e48d7c815c8aad76e009ad15a066a0016b2f373d1b3
     duration: 474
     duration_text: '07:54'
+    description_ai: |
+      This video introduces the concept of owned rows in the Marketplace application, explaining how users can create and edit their own ads while others can only view them. It also covers the final project outline, including the midterm results, the importance of staying on track with assignments, and the structure of the final exam, which will involve building a Marketplace application using Django. The video emphasizes the need for students to understand ownership roles, use AI responsibly, and maintain consistent progress throughout the semester.
     description: |
       SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt1: rows owned by the logged-in user, menus, and django-crispy-forms. Recorded 16 November 2026.
   2026-11-19-Week13.m4v:
     logical_key: DJF26_13
-    title: 'DJF26 Week 13: JavaScript and JavaScript Objects (15:24)'
+    title: 'Week 13: JavaScript and JavaScript Objects (15:24)'
+    title_ai: 'Week 13: JavaScript and Marketplace Photos (15:24)'
     tags: djf26, si357, si664, django, lecture, marketplace, mkt2, javascript
     size: 754040815
     sha256: 42a59d408fa82e40266e5c597a8298083420be41d13c2d39a8b16234baac6f44
     duration: 924
     duration_text: '15:24'
+    description_ai: |
+      This video introduces the use of JavaScript in the Marketplace application, focusing on adding and displaying photos. The instructor explains the importance of understanding JavaScript for future assignments and emphasizes careful code management to avoid breaking existing functionality. The video also covers due dates and holiday scheduling for the course, highlighting the flexibility students have in managing their workload.
     description: |
       SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt2: JavaScript, JavaScript objects, and pictures. Recorded 19 November 2026.
   2026-11-25-Week14.m4v:
     logical_key: DJF26_14
-    title: 'DJF26 Week 14: Many-to-Many (7:55)'
+    title: 'Week 14: Many-to-Many (7:55)'
+    title_ai: 'Many-to-Many Relationships and Database Models (7:55)'
     tags: djf26, si357, si664, django, lecture, marketplace, mkt3, many-to-many
     size: 398114610
     sha256: bd03e124dcdb32acfb0f2a969b6ca1bf54622b228de889904b1c7065e25e83c5
     duration: 475
     duration_text: '07:55'
+    description_ai: |
+      This video covers the concept of many-to-many relationships in databases, focusing on how comments are modeled as a junction table between ads and users. The instructor explains the assignment of adding comments, the importance of GitHub for version control, and the structure of the final exam which includes a significant programming component. The video also discusses the use of Git, rollback scripts, and the overall course structure for the final week before the exam.
     description: |
       SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt3: many-to-many relationships and comments. Recorded 25 November 2026.
