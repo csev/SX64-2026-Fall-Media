@@ -1,0 +1,37 @@
+# Drop this folder on Upload, then Process media.yaml.
+# collection is omitted so the selected collection is used.
+
+course_hint: SI 357, SI 664, Django, Python, Marketplace, crispy forms, JavaScript, many-to-many, Dr. Chuck, Chuck Severance
+whisper_vocabulary: dj4e-whisper-vocabulary.txt
+whisper_replacements: dj4e-whisper-replacements.txt
+entries:
+  2026-11-16-Week12.m4v:
+    logical_key: DJF26_12
+    title: 'DJF26 Week 12: Owned Rows, Menus, and Crispy Forms (7:54)'
+    tags: djf26, si357, si664, django, lecture, marketplace, mkt1
+    size: 592027748
+    sha256: 6409908c6b68e0de8b833e48d7c815c8aad76e009ad15a066a0016b2f373d1b3
+    duration: 474
+    duration_text: '07:54'
+    description: |
+      SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt1: rows owned by the logged-in user, menus, and django-crispy-forms. Recorded 16 November 2026.
+  2026-11-19-Week13.m4v:
+    logical_key: DJF26_13
+    title: 'DJF26 Week 13: JavaScript and JavaScript Objects (15:24)'
+    tags: djf26, si357, si664, django, lecture, marketplace, mkt2, javascript
+    size: 754040815
+    sha256: 42a59d408fa82e40266e5c597a8298083420be41d13c2d39a8b16234baac6f44
+    duration: 924
+    duration_text: '15:24'
+    description: |
+      SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt2: JavaScript, JavaScript objects, and pictures. Recorded 19 November 2026.
+  2026-11-25-Week14.m4v:
+    logical_key: DJF26_14
+    title: 'DJF26 Week 14: Many-to-Many (7:55)'
+    tags: djf26, si357, si664, django, lecture, marketplace, mkt3, many-to-many
+    size: 398114610
+    sha256: bd03e124dcdb32acfb0f2a969b6ca1bf54622b228de889904b1c7065e25e83c5
+    duration: 475
+    duration_text: '07:55'
+    description: |
+      SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt3: many-to-many relationships and comments. Recorded 25 November 2026.

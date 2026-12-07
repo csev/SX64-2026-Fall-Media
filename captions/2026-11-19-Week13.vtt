@@ -1,0 +1,413 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.280
+ Hello, and welcome to week 13, where we continue to work on the Marketplace application.
+
+00:00:05.280 --> 00:00:09.520
+ This week, we're actually going to learn a whole new programming language.
+
+00:00:09.520 --> 00:00:13.680
+ In one week, we're going to learn JavaScript. Hopefully, some of you know it.
+
+00:00:13.680 --> 00:00:19.520
+ Like I always do, just like HTML and CSS, I'm going to try to teach you as little JavaScript
+
+00:00:19.520 --> 00:00:24.560
+ as I can, to the point where you can get stuff done. I'm not trying to teach you
+
+00:00:25.120 --> 00:00:30.720
+ to write JavaScript from scratch, especially with AI these days. It's not that hard to write new
+
+00:00:30.720 --> 00:00:35.760
+ stuff. But I want you to be able to read it and understand it and look at my sample code and copy
+
+00:00:35.760 --> 00:00:43.840
+ from my sample code, etc. So now we're going to be adding photos, which is cool. Like anybody
+
+00:00:43.840 --> 00:00:51.680
+ with application is going to want to upload like avatars or pictures of your thing you're selling
+
+00:00:51.680 --> 00:01:00.880
+ or whatever. Photos are important. So we're going to learn how to do photos and how to show them
+
+00:01:00.880 --> 00:01:11.200
+ and have a neat maximizing display, etc. So I'm not really selling my 2009 Mustang. Of course not.
+
+00:01:11.200 --> 00:01:16.000
+ I'm keeping it. It's a racing season. Well, actually, racing goes all year round,
+
+00:01:16.000 --> 00:01:21.280
+ but in the Midwest, where we're at, it's cold and we won't be racing much more in the Midwest.
+
+00:01:22.560 --> 00:01:28.880
+ So we're going to learn a new language. I've got 60 minutes of lecture and 20 more minutes about
+
+00:01:28.880 --> 00:01:35.600
+ how object orientation works. Now, even if you think you know JavaScript, that object-oriented
+
+00:01:35.600 --> 00:01:41.600
+ part is good because like I said, this course is about object orientation and JavaScript's object
+
+00:01:41.600 --> 00:01:50.240
+ orientation is very, very yummy. And so if you watch the Python object orientation earlier this
+
+00:01:50.240 --> 00:01:55.440
+ semester, and then you watch the JavaScript orientation, you'll see that kind of most of
+
+00:01:55.440 --> 00:02:00.640
+ the slides are the same. But like when I show you code, it's very different. And many people
+
+00:02:00.640 --> 00:02:06.480
+ think that the JavaScript object-oriented approach is one of the more elegant ones. And I have to
+
+00:02:06.480 --> 00:02:12.400
+ agree with that. So it's worth your time. I've got some code walkthroughs. And again, I keep telling
+
+00:02:12.400 --> 00:02:16.800
+ you, don't just tell AI to write code for you. You're supposed to understand what's in the
+
+00:02:16.800 --> 00:02:22.320
+ walkthroughs so that you can pull relevant pieces. The autograder is not going to reward you for some
+
+00:02:22.320 --> 00:02:29.120
+ amazing thing that's way more than what I'm asking you to do. I'm asking you to learn how to read
+
+00:02:29.120 --> 00:02:35.200
+ code and adapt code. So the assignment is adding pictures. I'll say this over and over and over
+
+00:02:35.200 --> 00:02:42.080
+ again. You can't destroy your working marketplace one code, right? You got to cut and paste carefully.
+
+00:02:42.880 --> 00:02:47.840
+ Look at the sample code, bring it in, figure it out. Finding what the cut points are and what to
+
+00:02:47.840 --> 00:02:52.880
+ move is the important part about it. The biggest problem that students have in the last part of
+
+00:02:52.880 --> 00:03:00.960
+ this course is they've got something working from last week. And then they add two lines
+
+00:03:00.960 --> 00:03:08.240
+ and it blows up. And they take the whole thing, last week's code, this week's code, put it in AI
+
+00:03:09.040 --> 00:03:15.600
+ and say, "Hey, I got this error." And it's like, "Huh, it's a little funky. I'm gonna rewrite it
+
+00:03:15.600 --> 00:03:20.400
+ all. I'm just gonna look at what it's trying to do and just rewrite it all." And then you paste it
+
+00:03:20.400 --> 00:03:25.680
+ back in and it might have solved the problem because AI is good at that. The problem is it
+
+00:03:25.680 --> 00:03:32.000
+ rewrote it, okay? And so then you go to the autograder and you can't even pass the marketplace one
+
+00:03:32.000 --> 00:03:38.080
+ autograder anymore. You were passing marketplace one two days ago. So just be really careful. And
+
+00:03:38.080 --> 00:03:46.000
+ that's where the Git instructions that I give you, where you take a snapshot at the end of each week
+
+00:03:46.000 --> 00:03:53.840
+ are super useful. So that if you're like working on marketplace two and you do something foolish,
+
+00:03:53.840 --> 00:03:58.640
+ like use AI too much, you'd be like, "Oh no, I want to start over. Can I go back to where I was
+
+00:03:58.640 --> 00:04:03.120
+ a couple hours ago?" And the answer is yes, you can. You can actually go back a couple hours and
+
+00:04:03.120 --> 00:04:08.720
+ use GitHub. So that's cool stuff. So the rest of the semester, we got a lot of work to do.
+
+00:04:08.720 --> 00:04:13.520
+ We're kind of getting through some things. We're installed. We have multi-user applications own
+
+00:04:13.520 --> 00:04:17.760
+ rows. Now we're going to do JavaScripts and images on and on. So we're going to have more
+
+00:04:17.760 --> 00:04:24.240
+ and more stuff that we're going to do. So the schedule this time of year and fall semester
+
+00:04:25.120 --> 00:04:33.280
+ at University of Michigan is problematic. We have this holiday on the last Thursday of the month
+
+00:04:33.280 --> 00:04:42.480
+ in November called Thanksgiving. And so what you'll see is I'm recording this lecture today.
+
+00:04:42.480 --> 00:04:49.440
+ Well, actually not today. It's like the day after today. I'm on the Thursday. So I'm recording this
+
+00:04:49.440 --> 00:04:56.480
+ on the Thursday and you've got marketplace one due tomorrow. And then I don't give you assignments
+
+00:04:56.480 --> 00:05:09.440
+ that are due, nor do I require you to do assignments over the holidays. But so the problem is it's from
+
+00:05:09.440 --> 00:05:17.120
+ a teaching perspective. This November holiday just messes everything up. But you'll notice that the
+
+00:05:17.120 --> 00:05:23.040
+ next actual due date after the holiday is the fourth. So technically it would normally be the
+
+00:05:23.040 --> 00:05:27.920
+ 27th of November, but now it's the fourth of December. And that's in case you want to take
+
+00:05:27.920 --> 00:05:34.960
+ your holiday. And then away you go. The last day of class is the 11th of December and that market
+
+00:05:34.960 --> 00:05:46.320
+ three is due on that. Oh, I got a typo here. Hang on. And because we had the PHP shell problem,
+
+00:05:46.320 --> 00:05:53.120
+ I had to move what would have been due on the 11th and turn it into the final exam. So you're
+
+00:05:53.120 --> 00:05:58.000
+ going to kind of know in advance, not yet, but on the 25th of November, I will release
+
+00:05:58.000 --> 00:06:05.520
+ 60% of the final exam and you will be able to start on it even over Thanksgiving break. Okay.
+
+00:06:05.520 --> 00:06:11.120
+ So that's the sort of due dates, nothing due in the week of holiday, nothing due and over the holiday,
+
+00:06:11.760 --> 00:06:16.960
+ not even something due on the Monday as soon as you get back from holiday. Okay. You got all the
+
+00:06:16.960 --> 00:06:23.840
+ way till Friday. Now, why is this? So I consider these a pretty, I could have put a due date on the
+
+00:06:23.840 --> 00:06:29.760
+ 25th. I could have got more into the class, but here is the problem, especially for those of you
+
+00:06:29.760 --> 00:06:34.480
+ not familiar. You know, it's your first semester at University of Michigan or you're an off-campus
+
+00:06:34.480 --> 00:06:43.200
+ student. Things are weird. So it's currently Thursday, the 19th. There's a lot of people
+
+00:06:43.200 --> 00:06:49.680
+ who want to avoid the holiday rush on airplanes or driving or whatever. And so they kind of,
+
+00:06:49.680 --> 00:06:54.560
+ the last part of this week, they're like, I'm getting a head start on the holiday.
+
+00:06:54.560 --> 00:07:00.160
+ And then if they haven't started by like Thursday or Friday, get a head start on holiday, they're
+
+00:07:00.160 --> 00:07:04.960
+ like, oh, there's only three days and nothing really happens. Teachers don't put due dates here.
+
+00:07:04.960 --> 00:07:10.880
+ So I could take off for the holiday on the Monday, the 23rd. Yeah, that would be great.
+
+00:07:10.880 --> 00:07:17.600
+ And then, okay, the holiday's over and I don't want to rush back. And so the week after the holiday,
+
+00:07:17.600 --> 00:07:22.640
+ people like think that might be my holiday too. I'll just come back late and avoid the rush or
+
+00:07:22.640 --> 00:07:29.280
+ whatever. And then some people, especially people who are visiting family, perhaps internationally,
+
+00:07:29.920 --> 00:07:38.720
+ they decide they're not even coming back the second week of December. So I don't recommend it,
+
+00:07:38.720 --> 00:07:46.560
+ but it is surprisingly common practice that pretty much people leave on the 20th of November
+
+00:07:46.560 --> 00:07:56.160
+ and they don't even come back until January. I don't recommend it, but I deal with it. And so
+
+00:07:56.160 --> 00:08:03.200
+ what you see is you see the fact that I don't really know when you're going to be back on campus
+
+00:08:03.200 --> 00:08:07.200
+ or available. And I don't know how much the holiday is going to be disruption to you. Some people
+
+00:08:07.200 --> 00:08:18.320
+ just work over the holiday. Some people, you know. So I make it so that I've published everything
+
+00:08:18.320 --> 00:08:23.680
+ before the end of the semester. Market one's published, market two's published, market three's
+
+00:08:23.680 --> 00:08:29.600
+ published. You could do every one of those things on Friday the 20th and then really relax for the
+
+00:08:29.600 --> 00:08:36.000
+ rest of the semester. Or you can decide, or maybe you've already decided to go home on the 20th
+
+00:08:36.000 --> 00:08:42.560
+ and be with your family all through that next week. It's okay. As long as market one is done,
+
+00:08:42.560 --> 00:08:47.120
+ you don't have to do market two. So the key thing for you is I give you flexibility.
+
+00:08:47.760 --> 00:08:55.280
+ You can pull it forward. You can push it backward. I gave you really wide breadth of what you can do
+
+00:08:55.280 --> 00:09:04.320
+ on this. Now it will come as no surprise to you what I recommend you do. And that is get ahead.
+
+00:09:04.320 --> 00:09:11.200
+ Get all the way up to market three. Maybe use the holiday. If it was me, I'd probably be working
+
+00:09:11.200 --> 00:09:17.040
+ on every day except for the 26th and I might be done with the whole class by the end of the
+
+00:09:17.040 --> 00:09:22.240
+ Thanksgiving weekend. That'd be how I would do it. You don't have to do it the way I do it, but
+
+00:09:22.240 --> 00:09:27.600
+ get ahead, not behind. I understand it's difficult. You've got lots of classes.
+
+00:09:27.600 --> 00:09:32.720
+ This class is your more predictable class, so you can get it checked off.
+
+00:09:32.720 --> 00:09:38.080
+ Things are going to get crazy in your other classes, so getting ahead in this class is a good idea.
+
+00:09:39.920 --> 00:09:48.960
+ And if you recall, market four was originally due on 11th, if you look at the first syllabus,
+
+00:09:48.960 --> 00:09:54.480
+ but then we had that two and a half day outage call because of PHP shell. So I'm going to make
+
+00:09:54.480 --> 00:10:01.440
+ market four be 60% of the final exam and there's even at lectures. And so what I'll do is I will
+
+00:10:01.440 --> 00:10:09.680
+ publish market four, which is 60% of the final next week before holiday, which means even then
+
+00:10:09.680 --> 00:10:15.920
+ you can finish 60% of the final exam at your leisure between now and the 17th of December.
+
+00:10:15.920 --> 00:10:25.600
+ So don't delay to the last minute, although some of you will, and you'll survive if you're quick
+
+00:10:25.600 --> 00:10:31.680
+ and you don't have little problems. But I don't like messing with your holiday. Holidays are
+
+00:10:31.680 --> 00:10:35.680
+ important. You're all under a lot of stress and so I want you to spend time with your families.
+
+00:10:36.960 --> 00:10:43.440
+ And so if you go, you see that now in Canvas, everything is published all the way to the end
+
+00:10:43.440 --> 00:10:52.640
+ of the semester. And I plead with you to get ahead, not behind. Okay, enough of that, Chuck.
+
+00:10:52.640 --> 00:11:02.800
+ Okay, the video you are watching at this very minute is an experiment in new educational
+
+00:11:02.800 --> 00:11:08.560
+ technology. So this was last week's and I experimented with my new video server.
+
+00:11:08.560 --> 00:11:14.720
+ I built a video server. If you're interested, you can go to my programming with Dr. Chuck and AI.
+
+00:11:14.720 --> 00:11:18.320
+ I don't think it's published yet. I've made a podcast episode about building a video server
+
+00:11:18.320 --> 00:11:25.040
+ and this video server is awesome. It auto generates captions and it uses a streaming
+
+00:11:25.040 --> 00:11:33.120
+ technology called HLS, which is an adaptive bandwidth thing that I can do, that YouTube does already
+
+00:11:33.120 --> 00:11:38.560
+ and it's also a chunking. So it has edge caching. This is a high performance video.
+
+00:11:38.560 --> 00:11:46.320
+ What I'm just letting you know, I wrote it. The first production use of this was you last week.
+
+00:11:48.160 --> 00:11:57.680
+ And so I am testing it, beta testing it on you with this lecture. Given it's a beta test,
+
+00:11:57.680 --> 00:12:03.360
+ I want you to tell me if anything breaks, just send me email, csev@umich.edu if you're in this
+
+00:12:03.360 --> 00:12:10.000
+ class and you see this thing break or it messes up or some weird buffering thing or whatever.
+
+00:12:10.000 --> 00:12:16.000
+ Now, I mean, if it's a bad connection, try it again. But if it just seems to be working,
+
+00:12:16.000 --> 00:12:19.520
+ your connection's fine and all of a sudden, you know, my face freezes or whatever,
+
+00:12:19.520 --> 00:12:26.000
+ I want to know about that. So far, I've gotten only one student that said it had a problem,
+
+00:12:26.000 --> 00:12:32.640
+ like site not found, which I didn't understand. And then they never got back with me with
+
+00:12:32.640 --> 00:12:37.040
+ screenshots. I told them, try it again. Maybe it worked. So I've only had one student that said
+
+00:12:37.040 --> 00:12:44.400
+ anything was wrong, but I couldn't reproduce it. Everything was fine. Help me out here and tell me
+
+00:12:44.400 --> 00:12:51.040
+ if this is working or tell me if this is not working. So the final exam, I've already mentioned
+
+00:12:51.040 --> 00:12:58.720
+ the final exam will be during the final exam period. And 60% of the final will be marketplace
+
+00:12:58.720 --> 00:13:04.880
+ four, which I will soon publish. And you will have it you I'm going to make it so you can't start it.
+
+00:13:04.880 --> 00:13:11.040
+ So you have to finish marketplace three. And that's logical because marketplace four is
+
+00:13:11.040 --> 00:13:20.160
+ going to check marketplace three continues to work. Okay. And then part two is a surprise,
+
+00:13:20.160 --> 00:13:27.280
+ it will be the same week, which means don't expect to do marketplace for all the way up to the last
+
+00:13:27.280 --> 00:13:35.200
+ day of final exams. If this is a programming assignment, and I got a thing in mind, I'm not
+
+00:13:35.200 --> 00:13:40.640
+ going to tell you what it is yet. I'll just tell you that whatever the mysterious part of the final
+
+00:13:40.640 --> 00:13:46.480
+ exam is, the better the Python better the Django programmer you are, the easier it's going to be.
+
+00:13:46.480 --> 00:13:54.000
+ If it's coding, you'll have auto graders, but you may have to adjust your configuration.
+
+00:13:54.000 --> 00:13:59.760
+ So you might have to switch something around in the configuration. So I do all kinds of
+
+00:13:59.760 --> 00:14:08.240
+ things. So you whatever it is on part two, you should have marketplace four done before part two.
+
+00:14:08.960 --> 00:14:12.880
+ Okay. And that one I'll probably release
+
+00:14:12.880 --> 00:14:21.520
+ like the last week of class. I'm going to watch and if people get ahead, they're getting close
+
+00:14:21.520 --> 00:14:26.880
+ to marketplace four and they send me like, Hey, man, I'm done with everything. That puts me in a
+
+00:14:26.880 --> 00:14:33.840
+ good mood when you tell me you're done with stuff. And it's okay. I'll figure something out. You will
+
+00:14:33.840 --> 00:14:41.280
+ be able to get 60% of the final exam done starting next week. So that's cool. Again, you can use the
+
+00:14:41.280 --> 00:14:46.000
+ holiday as a time off or you can use the holiday as a catch up time. A lot of students use the
+
+00:14:46.000 --> 00:14:52.160
+ holidays catch up time. So okay, with that, thanks for watching the required viewing video.
+
+00:14:52.160 --> 00:15:00.320
+ This is fun. Thank you for testing my video streaming server. Let me know if you're having
+
+00:15:00.320 --> 00:15:12.080
+ problems watching this video. Cheers.
+

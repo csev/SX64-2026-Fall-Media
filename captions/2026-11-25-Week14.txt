@@ -1,0 +1,58 @@
+ Hello and welcome to week 14, the last week before the final exam. Our main topic is many-to-many relationships and databases.
+ And now all we're going to do is add one simple feature, not too bad, we're going to add comments, just like you might in any blog posting, etc.
+ where you have comments underneath it. And the key to a comment is, again, it's got an owner and each comment can be owned by somebody.
+ You can edit your own comments, delete your own comments, but you can see everyone else's comments.
+ But it's a many-to-many because we have many ads and many comments for many people.
+ So it's a many-to-many relationship with a comment that's modeled at the join, at the junction.
+ So all the assignments are released. I've even released stuff up to the first 60% of the final is released.
+ And, of course, that is because of the calendar. And the calendar is, you know, right now it's the beginning of the break.
+ And you pretty much have three whole weeks to do three things. Market two, market three, and market four. Market four is the final.
+ And so I'm not telling you when you have to do these things so much in terms of, you know, over the holidays, just you've got due dates and just sort of find your time in the next two and a half weeks.
+ OK, so week 14 is a pretty sort of chunk of material week. The many-to-many database model is a really important concept. It's got a 45 minute lecture. It's worth a whole week in my mind.
+ There's walkthroughs, 26 minutes. We're talking, you know, over an hour and a half a lecture this week.
+ And, you know, the assignments is adding comments. And I'll talk a little bit about GitHub, but you just got to not destroy your code from here on in.
+ And, you know, you have to realize that when you're looking at my sample code, you don't just take all the sample code.
+ You take some of the sample code and put it in. And you're figuring out what parts of the sample code are relevant to get the many-to-many comment stuff.
+ And so the sample code is carefully designed by me to almost be the right answer, but you lose more than you gain if you just pull the sample code in full.
+ And use Git to save yourself. So the assignments have got to be done in order, and that includes all the way up through the final.
+ Okay. So I mentioned GitHub. And so you may already know a lot about GitHub. And if you've been using GitHub and you've noticed that Market is a GitHub repository, fine.
+ Don't listen to my instructions. You know how to use GitHub, use it. So when you checked out Market in the very first Market setup, you checked out a Git repository.
+ And as you started to modify that, you were modifying it. You can say, "Git diff." You can say, "What changes have I made?"
+ But the cool thing about Git is you can take snapshots or tags to create a spawn point as you're going through it.
+ And so you only take a snapshot. Don't do spawn point until your code is working, you have full marks in Canvas, and you're getting ready to do the next one.
+ So you should delay as long as possible until you know you're working. So then if you're going to have Marketplace 3, you should have a tag for Marketplace 2.
+ So if you're halfway through Marketplace 3 and you make a terrible mistake, you can go back.
+ So I have documentation at the end of each assignment that tells you roughly what you're going to do to save a tag. So it tells you what tag you're making, et cetera, et cetera, et cetera.
+ And so you'd make the tags, you can list the tags. And if you know enough about GitHub, you can roll back.
+ But it's a little hard. I mean, AI knows a lot about GitHub. I tell you what, all my friends were tired of me asking them GitHub questions until I had AI.
+ And now I just have AI do all my Git stuff. Because Git is kind of a--it's really wonderful and powerful, but it's kind of tricky.
+ So I built this script called rollback.sh, and it is documented and linked to. And it's sitting there in the DJ4E samples.
+ And you can do rollback. And it'll say, "Where do you want to roll back to?" And you say, "I want to roll back to Market 2." And it'll roll you back.
+ So using GitHub, when you finish assignment, make a snapshot. My instructions are at the end of each assignment's instructions.
+ You can--during the assignment, you can do Git diff, which is really cool to see the changes since the last tag that you committed.
+ If it all goes bad, like you pasted in something from AI and it wiped out a bunch of stuff, you can just run the rollback script.
+ And so, like I said, if you know Git, this is all redundant to you and just be the user Git-ness to and do all that.
+ And like I said, if you get confused, I get confused too when I'm using Git.
+ So paste in the GitHub, you know, do Git status and Git log and paste a few things in and say, "I want to go back to this."
+ And it's like, "Here, type these three commands." So I find AI really helpful when it comes to GitHub.
+ So final exam, part one, thanks to the PHP shell incident a while back. It's available on Canvas right now.
+ It is 60% of the final. It's market four. It's adding favorites. Now, this is a pretty significant amount of material to cover.
+ It was originally the last week of the course, but I--we kind of lost some time and so I just made it be the final.
+ And so there is material to watch, over two and a half hours of material to watch. So toward the end, there's a lot to learn.
+ So if you're doing this in the final, the good news is if you start early, we have office hours.
+ We have drop-in discussions. We have all kinds of things. We have Zooms. We've got slacks.
+ If you are working on this before finals and you're working on your final exam and you get stuck, we're going to help you the same way, right?
+ And so you can get lots of help. Once we start the final exam, it's kind of like you're most supposed to do kind of on your own.
+ And we won't have the same scheduled help. So if you can work on the final exam before the end of class, you've got scheduled help.
+ If not, it'll be sort of a more ad hoc help. Now, that is 60% of the final is this work.
+ Then after that, there's another 40% of the final. And I don't know what it is. I got some ideas.
+ I always like making something new in this 40% part. It's certainly not going to be face to face. It's not going to be in person.
+ It's not going to be an oral exam. You know, it's probably going to be some programming assignment with an auto grader.
+ I do that a lot or something else. So it'll be released right about the last day of classes so that you can start on it.
+ But I'm not going to release it super early. OK, so happy Thanksgiving. Happy break.
+ Don't forget about this class completely. You can move your stuff around.
+ Some of you are already ahead and I super love that.
+ And some of you are going to take a break. But then when you get if you have been taking a break and relaxing up to the exam up to the Thanksgiving,
+ then you better get on it when you get back because you're going to start running out of time.
+ OK, so one way or another, let's get you through the final and get you through to the end of the semester.
+ Cheers.

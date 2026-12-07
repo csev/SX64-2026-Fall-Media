@@ -1,0 +1,77 @@
+ Hello, and welcome to week 12, working on the Marketplace application.
+ So, it's a couple weeks after the midterm, so I have a really good picture of it, so
+ this is great news, you know, I've been asking you to keep up, and 263 out of 279 students
+ across all the sections, both online and on campus, have a 263 out of 279 have an A minus
+ or better after the midterm, and I feel good about that. Again, you know, you're glad when
+ you get a good grade, but I'm glad when you get a good grade as well. So, we are in the
+ final phase of the course. This is, I'm going to treat you like a Django developer, I'm
+ just going to show you techniques, expect you'll figure them out, show you sample code,
+ expect you'll figure that out. You may use AI to the extent that you feel like using
+ it. We're going to build an application together, and so here's kind of an outline of the rest
+ of the semester. We're going to cover a lot of topics. I wish there was two to three more
+ weeks in this semester. It just seems like every year things get tighter, like they trim
+ a day off or something. I don't know what they're doing, but I wish I had more time
+ to work with you, but we have to get her done between now and the end of the semester, and
+ with fall, especially with Thanksgiving, we keep losing more. But, so we already finished
+ getting started where you installed it. That was kind of like your break after the exam.
+ Now, we're going to learn about owned rows. And owned rows is the idea on Facebook Marketplace
+ that you can put up an ad that you can edit, and I can go look at your ad, and I can't
+ edit your ad, and I can put up my ad, and I can edit my ad, and you can look at mine.
+ Those are owned rows. So, you can think in Facebook Marketplace, each ad is a row, and
+ your ads are owned by you, and my ads are owned by me. Now, the key thing is, this is
+ a multi-user application. So, this is where we're at. So, when you log in, you have a
+ user ID. That's part of it. It's part of the session. And so, we need to make it so that
+ when we are adding a row, and this is the first time we're doing this, if you'll notice
+ back, if you go back to Auto's CRUD, literally anybody could edit any row. Any log in could
+ edit the entire database. Not a good design. So, in this assignment, users are going to
+ see all the data even when they're not logged in, but they can only edit their own data.
+ And so, we're going to do CRUD, create, and the way owned works is when you're creating
+ a row, that row is marked as belonging to you. You could create any row you want. Anybody
+ can create a row. But once it's created, it's marked as belonging to you. So, it records
+ ownership the moment of recording. Read is open. We don't check ownership for read. You
+ can read anything you want. Eventually, we'll have search and tags and all this stuff, right?
+ Because that's what Marketplace ads are supposed to be. People are supposed to look at them.
+ You get the pencil icon and the trash can icon only for the rows that you own. So, here's
+ how it looks in reality. So, now what we have is we have anonymous, nobody logged in. They
+ can see all the ads. They can't edit any of them. Okay? Whereas, the second one, we're
+ logged in as one person and we have one ad that belongs to us that we can edit. And we,
+ the second person that's logged in, can edit the third ad. But that first ad, 2009 Mustang,
+ belongs to somebody else. And that's okay. That's the concept of ownership roles. I have
+ a lot of flexibility in the first part of this class. I wanted you all cut up by the
+ midterm and that worked. I was really happy with that. So, midterm, I'm going to have
+ real late points. The good news is you got a lot of points if you kept up, right? And
+ if, of course, you have a problem, we'll always adjust. But don't expect generic, like soft,
+ any kind of soft deadlines. The late points are going to come on. I'm going to creep up
+ the late points. You can still be two days late and get an 80%. But if you look at the
+ overall grade that you're going to get, if you've done well up to this point, you could
+ have a few late points between now and the end of the semester. I'm going to work hard
+ to early release a bunch of stuff because Thanksgiving really messes up our schedule.
+ So Thanksgiving in the U.S. And I am still working on the final exam. I tend in the final
+ exam to have some kind of an extension assignment beyond the last assignment. So it does mean
+ that you have to be caught up with all the assignments because, as I've said before,
+ each marketplace assignment auto grader checks all of the assignment auto graders before
+ it. And so you can't just like kind of blow off the rest of semester thinking, oh, I'm
+ just going to take like a cool essay final exam. No, there is no essay final exam. Part
+ of the final exam will be building something in marketplace. Okay. It's not face to face.
+ You can travel. You can take it anywhere. You've seen the midterm. It's going to be
+ very much like the midterm. Different, but very much like it. So the best way to do well
+ on the final is just from now to the end of the semester, even with Thanksgiving, don't
+ fall behind, learn the material and just be a good Django developer because for the final
+ exam you will need to be a Django developer. And if you chose to do the extra credit using
+ localhost.run, you can literally do localhost.run for all the rest of the marketplace assignments
+ and you can do localhost.run for the exam, which again, the disadvantage of localhost.run
+ is that it's more complex to set up. You got to have more windows working on your computer
+ and you got to know what those windows are doing. And so if you flip and forget, it's
+ not that different than all the tabs you have in Python anywhere, but still you got to keep
+ track of it. That's okay. That's being a developer. The advantage is that you can edit your code
+ in VS code. And if you have AI, you can use AI to edit your code. But again, just if AI
+ writes your code and it doesn't meet my autograder, I don't care, right? You can't go like, well,
+ AI wrote it and look how cool it is. Sorry, I don't care how cool it is. Your job is to
+ read the sample code, borrow from the sample code, adapt a sample code, and that's what
+ the autograders are expecting. So if you just go like, hey, make a cool Facebook ads marketplace
+ clone and let it rip, it'll never pass the autograder. Okay? So use AI, but use AI to
+ solve the problems in this class, not just like say write a ads application, because
+ it can, but it won't pass the autograder. Okay. With that, I hope by now you know how
+ to balance the use of AI in this class and not get too crazy. Okay? So welcome to the
+ last half of the class. I think we're going to have a good time from now till mid-December.
+ Cheers.

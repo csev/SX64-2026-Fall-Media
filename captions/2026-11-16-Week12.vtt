@@ -1,0 +1,233 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.500
+ Hello, and welcome to week 12, working on the Marketplace application.
+
+00:00:05.500 --> 00:00:10.040
+ So, it's a couple weeks after the midterm, so I have a really good picture of it, so
+
+00:00:10.040 --> 00:00:18.160
+ this is great news, you know, I've been asking you to keep up, and 263 out of 279 students
+
+00:00:18.160 --> 00:00:27.920
+ across all the sections, both online and on campus, have a 263 out of 279 have an A minus
+
+00:00:27.920 --> 00:00:32.660
+ or better after the midterm, and I feel good about that. Again, you know, you're glad when
+
+00:00:32.660 --> 00:00:37.440
+ you get a good grade, but I'm glad when you get a good grade as well. So, we are in the
+
+00:00:37.440 --> 00:00:41.320
+ final phase of the course. This is, I'm going to treat you like a Django developer, I'm
+
+00:00:41.320 --> 00:00:45.680
+ just going to show you techniques, expect you'll figure them out, show you sample code,
+
+00:00:45.680 --> 00:00:50.120
+ expect you'll figure that out. You may use AI to the extent that you feel like using
+
+00:00:50.120 --> 00:00:54.320
+ it. We're going to build an application together, and so here's kind of an outline of the rest
+
+00:00:54.320 --> 00:00:59.640
+ of the semester. We're going to cover a lot of topics. I wish there was two to three more
+
+00:00:59.640 --> 00:01:06.280
+ weeks in this semester. It just seems like every year things get tighter, like they trim
+
+00:01:06.280 --> 00:01:10.820
+ a day off or something. I don't know what they're doing, but I wish I had more time
+
+00:01:10.820 --> 00:01:14.800
+ to work with you, but we have to get her done between now and the end of the semester, and
+
+00:01:14.800 --> 00:01:21.440
+ with fall, especially with Thanksgiving, we keep losing more. But, so we already finished
+
+00:01:21.440 --> 00:01:26.080
+ getting started where you installed it. That was kind of like your break after the exam.
+
+00:01:26.080 --> 00:01:31.400
+ Now, we're going to learn about owned rows. And owned rows is the idea on Facebook Marketplace
+
+00:01:31.400 --> 00:01:37.280
+ that you can put up an ad that you can edit, and I can go look at your ad, and I can't
+
+00:01:37.280 --> 00:01:43.360
+ edit your ad, and I can put up my ad, and I can edit my ad, and you can look at mine.
+
+00:01:43.360 --> 00:01:48.760
+ Those are owned rows. So, you can think in Facebook Marketplace, each ad is a row, and
+
+00:01:48.760 --> 00:01:53.720
+ your ads are owned by you, and my ads are owned by me. Now, the key thing is, this is
+
+00:01:53.720 --> 00:02:01.240
+ a multi-user application. So, this is where we're at. So, when you log in, you have a
+
+00:02:01.240 --> 00:02:07.080
+ user ID. That's part of it. It's part of the session. And so, we need to make it so that
+
+00:02:07.080 --> 00:02:12.120
+ when we are adding a row, and this is the first time we're doing this, if you'll notice
+
+00:02:12.120 --> 00:02:21.680
+ back, if you go back to Auto's CRUD, literally anybody could edit any row. Any log in could
+
+00:02:21.680 --> 00:02:29.120
+ edit the entire database. Not a good design. So, in this assignment, users are going to
+
+00:02:29.120 --> 00:02:34.320
+ see all the data even when they're not logged in, but they can only edit their own data.
+
+00:02:34.320 --> 00:02:40.680
+ And so, we're going to do CRUD, create, and the way owned works is when you're creating
+
+00:02:40.680 --> 00:02:45.400
+ a row, that row is marked as belonging to you. You could create any row you want. Anybody
+
+00:02:45.400 --> 00:02:50.560
+ can create a row. But once it's created, it's marked as belonging to you. So, it records
+
+00:02:50.560 --> 00:03:00.080
+ ownership the moment of recording. Read is open. We don't check ownership for read. You
+
+00:03:00.080 --> 00:03:04.640
+ can read anything you want. Eventually, we'll have search and tags and all this stuff, right?
+
+00:03:04.640 --> 00:03:10.160
+ Because that's what Marketplace ads are supposed to be. People are supposed to look at them.
+
+00:03:10.160 --> 00:03:16.740
+ You get the pencil icon and the trash can icon only for the rows that you own. So, here's
+
+00:03:16.740 --> 00:03:22.520
+ how it looks in reality. So, now what we have is we have anonymous, nobody logged in. They
+
+00:03:22.520 --> 00:03:31.240
+ can see all the ads. They can't edit any of them. Okay? Whereas, the second one, we're
+
+00:03:31.240 --> 00:03:37.120
+ logged in as one person and we have one ad that belongs to us that we can edit. And we,
+
+00:03:37.120 --> 00:03:43.480
+ the second person that's logged in, can edit the third ad. But that first ad, 2009 Mustang,
+
+00:03:43.480 --> 00:03:49.480
+ belongs to somebody else. And that's okay. That's the concept of ownership roles. I have
+
+00:03:49.480 --> 00:03:53.220
+ a lot of flexibility in the first part of this class. I wanted you all cut up by the
+
+00:03:53.220 --> 00:04:00.000
+ midterm and that worked. I was really happy with that. So, midterm, I'm going to have
+
+00:04:00.000 --> 00:04:07.520
+ real late points. The good news is you got a lot of points if you kept up, right? And
+
+00:04:07.520 --> 00:04:14.400
+ if, of course, you have a problem, we'll always adjust. But don't expect generic, like soft,
+
+00:04:14.400 --> 00:04:18.360
+ any kind of soft deadlines. The late points are going to come on. I'm going to creep up
+
+00:04:18.360 --> 00:04:23.300
+ the late points. You can still be two days late and get an 80%. But if you look at the
+
+00:04:23.300 --> 00:04:29.000
+ overall grade that you're going to get, if you've done well up to this point, you could
+
+00:04:29.000 --> 00:04:33.200
+ have a few late points between now and the end of the semester. I'm going to work hard
+
+00:04:33.200 --> 00:04:41.000
+ to early release a bunch of stuff because Thanksgiving really messes up our schedule.
+
+00:04:41.000 --> 00:04:50.360
+ So Thanksgiving in the U.S. And I am still working on the final exam. I tend in the final
+
+00:04:50.360 --> 00:04:56.560
+ exam to have some kind of an extension assignment beyond the last assignment. So it does mean
+
+00:04:56.560 --> 00:05:02.040
+ that you have to be caught up with all the assignments because, as I've said before,
+
+00:05:02.040 --> 00:05:06.960
+ each marketplace assignment auto grader checks all of the assignment auto graders before
+
+00:05:06.960 --> 00:05:12.720
+ it. And so you can't just like kind of blow off the rest of semester thinking, oh, I'm
+
+00:05:12.720 --> 00:05:16.920
+ just going to take like a cool essay final exam. No, there is no essay final exam. Part
+
+00:05:16.920 --> 00:05:23.860
+ of the final exam will be building something in marketplace. Okay. It's not face to face.
+
+00:05:23.860 --> 00:05:27.360
+ You can travel. You can take it anywhere. You've seen the midterm. It's going to be
+
+00:05:27.360 --> 00:05:33.760
+ very much like the midterm. Different, but very much like it. So the best way to do well
+
+00:05:33.760 --> 00:05:39.280
+ on the final is just from now to the end of the semester, even with Thanksgiving, don't
+
+00:05:39.280 --> 00:05:44.640
+ fall behind, learn the material and just be a good Django developer because for the final
+
+00:05:44.640 --> 00:05:51.740
+ exam you will need to be a Django developer. And if you chose to do the extra credit using
+
+00:05:51.740 --> 00:05:59.040
+ localhost.run, you can literally do localhost.run for all the rest of the marketplace assignments
+
+00:05:59.040 --> 00:06:05.300
+ and you can do localhost.run for the exam, which again, the disadvantage of localhost.run
+
+00:06:05.300 --> 00:06:10.560
+ is that it's more complex to set up. You got to have more windows working on your computer
+
+00:06:10.560 --> 00:06:14.320
+ and you got to know what those windows are doing. And so if you flip and forget, it's
+
+00:06:14.320 --> 00:06:18.600
+ not that different than all the tabs you have in Python anywhere, but still you got to keep
+
+00:06:18.600 --> 00:06:25.400
+ track of it. That's okay. That's being a developer. The advantage is that you can edit your code
+
+00:06:25.400 --> 00:06:33.360
+ in VS code. And if you have AI, you can use AI to edit your code. But again, just if AI
+
+00:06:33.360 --> 00:06:40.000
+ writes your code and it doesn't meet my autograder, I don't care, right? You can't go like, well,
+
+00:06:40.000 --> 00:06:47.480
+ AI wrote it and look how cool it is. Sorry, I don't care how cool it is. Your job is to
+
+00:06:47.480 --> 00:06:53.080
+ read the sample code, borrow from the sample code, adapt a sample code, and that's what
+
+00:06:53.080 --> 00:06:59.540
+ the autograders are expecting. So if you just go like, hey, make a cool Facebook ads marketplace
+
+00:06:59.540 --> 00:07:07.760
+ clone and let it rip, it'll never pass the autograder. Okay? So use AI, but use AI to
+
+00:07:07.760 --> 00:07:14.120
+ solve the problems in this class, not just like say write a ads application, because
+
+00:07:14.120 --> 00:07:19.880
+ it can, but it won't pass the autograder. Okay. With that, I hope by now you know how
+
+00:07:19.880 --> 00:07:25.320
+ to balance the use of AI in this class and not get too crazy. Okay? So welcome to the
+
+00:07:25.320 --> 00:07:31.400
+ last half of the class. I think we're going to have a good time from now till mid-December.
+
+00:07:31.400 --> 00:07:53.880
+ Cheers.
+
