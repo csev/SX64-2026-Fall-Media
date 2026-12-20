@@ -8,14 +8,15 @@ entries:
   2026-11-16-Week12.m4v:
     logical_key: DJF26_12
     title: 'Week 12: Owned Rows, Menus, and Crispy Forms (7:54)'
-    title_ai: 'Marketplace Ownership and Final Project Overview (7:54)'
+    title_ai: 'Marketplace Ownership and Django Development (7:54)'
     tags: djf26, si357, si664, django, lecture, marketplace, mkt1
+    tags_ai: Django, Marketplace, owned rows, user authentication, data ownership, multi-user, CRUD, autograder, final exam, Python, web development
     size: 592027748
     sha256: 6409908c6b68e0de8b833e48d7c815c8aad76e009ad15a066a0016b2f373d1b3
     duration: 474
     duration_text: '07:54'
     description_ai: |
-      This video introduces the concept of owned rows in the Marketplace application, explaining how users can create and edit their own ads while others can only view them. It also covers the final project requirements, including the importance of user ownership, the structure of the course, and the final exam which will involve building a marketplace application. The instructor emphasizes the need for students to stay on track with assignments, use AI appropriately, and understand Django development for the final exam.
+      This video covers the final phase of the course, focusing on the Marketplace application. It explains the concept of owned rows, user authentication, and data ownership in a multi-user Django application. The instructor also discusses the final exam structure, grading policies, and the use of AI in the course.
     description: |
       SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt1: rows owned by the logged-in user, menus, and django-crispy-forms. Recorded 16 November 2026.
   2026-11-19-Week13.m4v:
@@ -44,3 +45,13 @@ entries:
       This video covers the concept of many-to-many relationships in databases, focusing on how to model comments in a Django application. The instructor explains the structure of comments, their relationships with ads and users, and the importance of using GitHub for version control. The video also provides an overview of the final exam, including the assignment to add comments and the use of Git for code management.
     description: |
       SI 357 / SI 664 weekly lecture, Fall 2026. Scheduled topic is Marketplace Mkt3: many-to-many relationships and comments. Recorded 25 November 2026.
+  2026-12-10-Final.m4v:
+    logical_key: 2026_12_10_Final
+    title: '2026-12-10-Final (8:50)'
+    title_ai: 'Final Exam Overview and Puzzle Assignment (8:50)'
+    size: 424385627
+    sha256: 267649fedb6911b02920dd9c9ce890df20b8bcab295cdd241cb4369467bd7482
+    duration: 530
+    duration_text: '08:50'
+    description_ai: |
+      This video provides an overview of the final exam for SI 357 and SI 664, including details about the exam schedule, format, and components. It also introduces the mystery exam, a puzzle-based assignment that involves analyzing a Django application and solving clues. The video includes information about grading policies, extra credit, and the possibility of incompletes for students who face unexpected circumstances.
